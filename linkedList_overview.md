@@ -283,20 +283,8 @@ int countNodes() {
 4. Detect a loop in a linked list.
 5. Remove duplicate elements.
 
-# 11. Viva Questions
 
-1. What is a linked list?
-2. What is a node?
-3. What is a self-referential structure?
-4. Why do we use malloc()?
-5. What is the purpose of the head pointer?
-6. What is the significance of NULL?
-7. What is the difference between an array and a linked list?
-8. What is the time complexity of insertion at the beginning?
-9. What is the time complexity of traversal?
-10. Why should we use free()?
-
-# 12. Quick Revision
+# 11. Quick Revision
 
 | Operation | Time Complexity |
 |---|---|
